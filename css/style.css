@@ -1,0 +1,28 @@
+* {
+  background-color: gainsboro;
+}
+
+main {
+    min-height: calc(100vh - 160px);
+  }
+
+  /*--Estilos para las tarjetas e imágenes agregando transiciones y efecto hover --*/
+
+#contenedor {
+  margin-top: 2rem;
+}
+.card img {
+  object-fit: cover;
+  height: 250px;
+}
+
+.card img {
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  cursor: pointer;
+}
+
+.card img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
